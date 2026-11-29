@@ -16,6 +16,8 @@
 - [Tiers and the start gate](docs/concepts/tiers-and-start-gate.md)
 - [Roles and cost](docs/concepts/roles-and-cost.md)
 - [Critic and evidence](docs/concepts/critic-and-evidence.md)
+- [Goals and stages](docs/concepts/goals-and-stages.md)
+- [Learning loops](docs/concepts/learning-loops.md)
 - [Memory adapter](docs/concepts/memory-adapter.md)
 
 ## Modules
@@ -27,12 +29,13 @@
 - [Second opinion](docs/modules/second-opinion.md)
 - [Design reference](docs/modules/design-reference.md)
 - [Remote review](docs/modules/remote-review.md)
+- [Learning loop](docs/modules/learning-loop.md)
 
 ## Reference
 
 - [Claude Code](docs/platforms/claude-code.md) and [Codex](docs/platforms/codex.md) differences
-- [Skills](plugins/human-agent-process/skills/start-gate/SKILL.md): start-gate, software-dev-process, knowledge-work-process, critic-reviewer, qa-engineer
-- [Templates](templates/README.md): PROJECT_START, HANDOFF, task and review templates
+- [Skills](plugins/human-agent-process/skills/start-gate/SKILL.md): start-gate, software-dev-process, knowledge-work-process, critic-reviewer, qa-engineer, learning-loop
+- [Templates](templates/README.md): PROJECT_START, HANDOFF, GOAL, LEARNING_LOOP, task and review templates
 - [Terminology](docs/reference/terminology.md)
 
 ## Optional

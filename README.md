@@ -110,8 +110,9 @@ new products, and anything where a wrong "done" is expensive.
   hooks on both platforms hand it to every session and subagent, and agents
   build on it instead of reopening it ([how it works](docs/concepts/owner-override.md)).
 - **Guardrails from real failures.** Modules for growing files,
-  automation writing into shared repos, promised recurring jobs, and
-  forgotten consumers. Each one exists because something broke
+  automation writing into shared repos, promised recurring jobs,
+  forgotten consumers, parallel paths built beside existing ones, and
+  self-changing loops with no way to show an effect. Each one exists because something broke
   ([the stories](docs/why/README.md)).
 
 ## Works with Claude Code and Codex
@@ -136,7 +137,7 @@ flowchart LR
 | --- | --- | --- |
 | Install | plugin marketplace + rules block | plugin + `AGENTS.md` block |
 | Roles | subagents | agents |
-| Skills | same five skills | same five skills |
+| Skills | same six skills | same six skills |
 | Details | [Claude Code notes](docs/platforms/claude-code.md) | [Codex notes](docs/platforms/codex.md) |
 
 ## Quickstart
@@ -206,11 +207,12 @@ set with `--modules a,b`.
 | [second-opinion](docs/modules/second-opinion.md) | money or statistics depend on assumptions, or findings contradict each other; uses only a call you set up |
 | [design-reference](docs/modules/design-reference.md) | user-facing work (screens, pages, visual reports) |
 | [remote-review](docs/modules/remote-review.md) | a result can be looked at; the link works on the device you review on |
+| [learning-loop](docs/modules/learning-loop.md) | something is built that changes itself from its results; checks suitability first, may only measure and propose without a test bench |
 
 ## Documentation
 
 - Start: [see it work](docs/start/see-it-work.md), [quickstart](docs/start/quickstart.md), [install for agents](docs/start/install-for-agents.md)
-- Concepts: [owner boundary](docs/concepts/owner-boundary.md), [owner override](docs/concepts/owner-override.md), [tiers and start gate](docs/concepts/tiers-and-start-gate.md), [roles and cost](docs/concepts/roles-and-cost.md), [critic and evidence](docs/concepts/critic-and-evidence.md), [memory adapter](docs/concepts/memory-adapter.md)
+- Concepts: [owner boundary](docs/concepts/owner-boundary.md), [owner override](docs/concepts/owner-override.md), [tiers and start gate](docs/concepts/tiers-and-start-gate.md), [roles and cost](docs/concepts/roles-and-cost.md), [critic and evidence](docs/concepts/critic-and-evidence.md), [goals and stages](docs/concepts/goals-and-stages.md), [learning loops](docs/concepts/learning-loops.md), [memory adapter](docs/concepts/memory-adapter.md)
 - [Why the rules exist](docs/why/README.md), [decisions](docs/decisions/2026-11-04-two-platforms-one-core.md), [reference](docs/reference/terminology.md)
 - [Templates](templates/README.md), [examples](examples/minimal-adoption/README.md)
 

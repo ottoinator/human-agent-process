@@ -43,5 +43,19 @@ people, projects, and lessons. Searched before work, written after.
 **`human-validation-missing`** — an explicit marker that real user, customer,
 market, or expert validation has not happened.
 
+**Goal file** — the file that carries a multi-session goal: goal, success
+measure, state, stage log. Read first after every compaction.
+
+**Stage** — one bounded piece of work toward a goal (plan, build, review,
+measure). Ends with a handoff naming the next stage's kind; the model is sized
+to that kind.
+
+**Learning loop** — anything that changes itself from its results, or proposes
+such changes. Checked for suitability before it is built; stages measure,
+propose, test, act.
+
+**Place decision** — the record of which existing component already does a
+job, and whether the change extends it or why not (`place_decision`).
+
 **Done contract** — the conditions that must be satisfied before work is
 honestly complete.

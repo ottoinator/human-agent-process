@@ -24,6 +24,12 @@ subagent's completion message, not a happy path, not an HTTP 200.
 - Push is not deploy; runtime claims need health, log, URL, screenshot, or
   replay evidence.
 
+After a live change, check the real path at once, read-only or on test data
+unless the owner approved side effects. A watcher that only shows the process
+is alive tells you little: monitoring measures progress toward the goal, and
+what sits in a backlog, not only liveness. Story:
+[running, but not getting anywhere](../why/ran-but-stuck.md).
+
 A repeated incident needs the violated invariant, the producer-to-consumer
 path, a falsified alternative, a negative test, and a guardrail. A second
 break of the same kind needs a systemic guardrail.

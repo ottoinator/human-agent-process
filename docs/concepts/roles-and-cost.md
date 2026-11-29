@@ -25,7 +25,18 @@ files from them.
 - Briefs stay under 500 words: scope, write scope, verification, output
   contract.
 - When the work package changes, write a [handoff](../../templates/HANDOFF.md)
-  and continue in a fresh session.
+  and continue in a fresh session. A goal that outlives a session keeps its
+  state in a goal file ([goals and stages](goals-and-stages.md)).
+- **Model by stage.** With several models available, the handoff names the
+  next stage's kind and the model follows it: planning, verdicts, hard bugs,
+  money, and statistics take the strongest model; building takes a cheaper
+  one; watching is a script.
+- **Cheaper critic.** A critic without money or statistics risk may run on a
+  cheaper model and lower effort. Risk classes keep the full setting.
+- **A steering lead delegates builds.** A lead running a multi-step goal hands
+  non-trivial builds to the implementer and keeps its own context small.
+- **Parallel builds only on disjoint components.** A request for a component
+  already in build queues behind it.
 
 Why: roles that overlap burn budget twice and blur who is accountable.
 

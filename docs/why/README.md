@@ -8,3 +8,7 @@ lesson is kept, the identifying detail dropped.
 - [Two agents, one working tree](shared-working-tree.md): the concurrency
   module.
 - [Seven forgotten places](forgotten-places.md): the impact-map module.
+- [Six paths to the same data](built-beside.md): the impact-map module and
+  one build stream per component.
+- [Running, but not getting anywhere](ran-but-stuck.md): progress watchers and
+  checking the real path after a change.

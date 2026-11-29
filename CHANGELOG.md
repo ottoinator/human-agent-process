@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.2.0 - 2026-11-29
+
+- **Goal files and stages.** A goal that outlives a session keeps its state in
+  a goal file; each stage ends with a handoff that names the next stage's
+  kind, and continues in a fresh session. Docs:
+  `docs/concepts/goals-and-stages.md`. New template `templates/GOAL.md`;
+  `HANDOFF.md` gains the goal-file path and the kind of the next stage.
+- **Model by stage.** The model is sized to the stage; a critic without money
+  or statistics risk may run cheaper; a steering lead builds through the
+  implementer; parallel builds only on disjoint components.
+- **Progress watchers.** Monitoring measures progress toward the goal, not
+  only liveness; after a live change the real path is checked at once.
+- **Place of change.** The impact-map module asks to name the component that
+  already does the job before adding one. New field `place_decision` in
+  `PROJECT_START.md`.
+- **New module and skill: learning-loop**, on by default (`-learning-loop` to
+  opt out). Suitability check, profile template `templates/LEARNING_LOOP.md`,
+  stages measure, propose, test, act. This standard is new; its own effect
+  verdict is still open.
+- Two new why-stories: six paths to the same data, and running but not getting
+  anywhere. Decision record:
+  `docs/decisions/2026-11-29-goals-placement-learning-loops.md`.
+- The generated block stays within 12288 bytes by tightening existing
+  sentences.
+
 ## 2.1.0 - 2026-11-20
 
 - **Owner Override.** A premise the owner sets with `Owner Override: <premise>`

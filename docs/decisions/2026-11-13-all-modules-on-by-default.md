@@ -35,6 +35,9 @@ Opting out uses a minus prefix: `--modules -remote-review,-impact-map` means
 all default modules except those. `--modules a,b` still selects an exact set,
 `none` still selects none. Mixing both forms is an error.
 
+Note (2.2.0): the learning-loop module is also on by default; opt out with
+`--modules -learning-loop`.
+
 ## Consequences
 
 - The all-modules block is about 10.9 KB (Claude) and 11.4 KB (Codex), under
