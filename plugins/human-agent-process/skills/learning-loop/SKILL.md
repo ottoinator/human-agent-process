@@ -16,7 +16,7 @@ it may act. This standard is new; its own effect verdict is still open.
   most), or no way back: `do not build`.
 - The measurement is unreliable (hand counting, a metric that changed
   definition), there is no test bench on past data, fewer than about 20
-  independent cases exist, the expected effect is below the smallest effect the
+  independent cases exist (rule of thumb), the expected effect is below the smallest effect the
   measurement can detect, or there is no stop rule: `measure and propose only`.
 - Real money or an outbound action is involved: stage 2 at most; the owner
   decides anything beyond.
@@ -55,7 +55,8 @@ Answer per loop with one of: `effect shown`, `open`, `no effect shown`.
 
 - `effect shown` is before-and-after without a control group; say so.
 - The smallest detectable effect applies to a comparison on the same cases; a
-  before-and-after with an estimated baseline needs roughly 1.6 times more.
+  before-and-after with an estimated baseline needs roughly 1.6 times more
+  (rule of thumb).
 - `open` does not mean "does not work". With an unreliable measurement even a
   passed verdict does not count.
 - A loop that already runs under owner approval keeps running until the owner
@@ -63,5 +64,6 @@ Answer per loop with one of: `effect shown`, `open`, `no effect shown`.
 
 ## Check the standard itself
 
-Re-run the known-answer examples (one loop that must pass, one that must fail)
-whenever this standard changes; never edit the expected answers afterwards.
+No known-answer examples ship yet. Before changing this standard, write two
+example profiles (one loop that must pass, one that must fail) and re-run them
+on every later change; never edit the expected answers afterwards.

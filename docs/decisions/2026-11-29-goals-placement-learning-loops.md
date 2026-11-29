@@ -49,5 +49,5 @@ module line is enough to trigger it.
 
 ## Consequences
 
-The effect of the learning-loop standard itself is open; it is re-checked
-with known-answer examples whenever the standard changes.
+The effect of the learning-loop standard itself is open. No known-answer examples
+ship yet; they are to be written before the standard is first changed.

@@ -85,6 +85,7 @@ check "leak scan, history, with private terms" env HAP_PRIVATE_TERMS="$TERMS" no
 if [ -n "$NOTES" ]; then
   if [ -f "$NOTES" ]; then mkdir -p "$T/notes" && cp "$NOTES" "$T/notes/RELEASE_NOTES.md"; check "leak scan, release notes" env HAP_PRIVATE_TERMS="$TERMS" node scripts/leak-scan.mjs --root "$T/notes"
   else bad "HAP_RELEASE_NOTES points at a missing file"; fi
+else echo "NOTE release notes not scanned (HAP_RELEASE_NOTES unset)"
 fi
 
 if [ "$LOCAL" = 0 ]; then
@@ -95,7 +96,7 @@ if [ "$LOCAL" = 0 ]; then
   check "release $VERSION exists" gh release view "$VERSION" -R "$GH_REPO"
   check "tag $VERSION points at origin/main" bash -c "[ \"\$(git rev-parse '$VERSION^{commit}')\" = \"\$(git rev-parse origin/main)\" ]"
   check "CHANGELOG has ## $V" grep -q "^## $V" CHANGELOG.md
-  check "latest CI run on main succeeded" bash -c "[ \"\$(gh run list -R $GH_REPO --branch main -L 1 --json conclusion -q '.[0].conclusion')\" = success ]"
+  check "latest CI run on main succeeded on HEAD" bash -c "[ \"\$(gh run list -R $GH_REPO --branch main -L 1 --json conclusion,headSha -q '.[0].conclusion + \" \" + .[0].headSha')\" = \"success \$(git rev-parse HEAD)\" ]"
 fi
 
 if [ "$fail" != 0 ]; then echo "ACCEPTANCE RED"; exit 1; fi
