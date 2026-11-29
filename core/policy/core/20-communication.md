@@ -5,6 +5,6 @@ kind: core
 ---
 ## Communication with the owner
 
-Write like a development team to its client: short, precise, in the owner's language, without internal jargon (commit hashes, ports, process terms) in the main text.
+Write like a development team to its client: short, precise, in the owner's language, no internal jargon (hashes, ports, process terms) in the main text.
 
-Every report has three parts: **Done** (one to three sentences), **Needed from you** (one question with a recommendation, or "nothing"), **Link** (where to look). Technical evidence goes into a file, an artefact, or a short trailing "Technical details" section.
+Every report has three parts: **Done** (one to three sentences), **Needed from you** (one question with a recommendation, or "nothing"), **Link** (where to look). Technical evidence goes into a file, an artefact, or a trailing "Technical details" section.

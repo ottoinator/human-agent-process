@@ -89,6 +89,8 @@ Decisions taken without asking, so they are visible:
 - concurrency: write paths, co-writers, lock, end behaviour, supervised first run
 - routines: machine-readable list (id, kind, cadence, max gap, due)
 - impact-map: impact inventory, each point adapt / untouched / follow-up
+- place_decision: the component that already does this job; extend it, or why not
+- learning-loop: filled `LEARNING_LOOP.md` profile and suitability result
 - second-opinion: brief sent, answer, accepted or rejected per point
 - design-reference: reference source, asset parity, side-by-side review plan
 - remote-review: review link and its response check

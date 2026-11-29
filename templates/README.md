@@ -2,7 +2,7 @@
 
 | Folder | Contents | Repo assumptions |
 | --- | --- | --- |
-| *(top level)* | `PROJECT_START.md` (the start-gate record) and `HANDOFF.md` (package change). | None. Both are safe as-is. |
+| *(top level)* | `PROJECT_START.md` (the start-gate record), `HANDOFF.md` (stage change), `GOAL.md` (goal file for a goal that outlives a session), `LEARNING_LOOP.md` (profile for self-changing loops). | None. All are safe as-is. |
 | `project/` | `AGENTS.md`, `ACCEPTANCE_CRITERIA`, `ARCHITECTURE_DECISION`, `QA_PLAN`, `RELEASE_CHECKLIST` | Written for multi-repo, CI-backed projects. Check each assumption against the repo you are in — see below. |
 | `agent/` | `TASK_BRIEF`, `REVIEW_REPORT`, `RCA_REPORT` | None. Agent-to-agent handoffs, safe as-is. |
 | `knowledge/` | `ARTEFACT_BRIEF`, `KNOWLEDGE_QA`, `CAPTURE_NOTE` | None. The knowledge-work equivalents of the project templates. |
