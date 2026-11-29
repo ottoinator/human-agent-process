@@ -34,6 +34,9 @@ check "still one codex block" "[ \$(blocks '$XH/AGENTS.md') -eq 1 ]"
 run --both --modules all; check "module change replaces in place" "[ \$(blocks '$CH/CLAUDE.md') -eq 1 ] && grep -q 'modules=.*routines' '$CH/CLAUDE.md'"
 run --both --modules -remote-review,-impact-map; check "module opt-out" "grep -q 'modules=.*routines' '$CH/CLAUDE.md' && ! grep -q 'modules=.*remote-review' '$CH/CLAUDE.md'"
 run --both --modules none; check "modules none" "grep -q 'modules=none' '$CH/CLAUDE.md' && [ \$(blocks '$CH/CLAUDE.md') -eq 1 ]"
+check "learning-loop module text present by default (claude)" "run --both --modules default; grep -q 'Module: learning loop' '$CH/CLAUDE.md'"
+run --both --modules -learning-loop; check "learning-loop opt-out removes module text (claude and codex)" "! grep -q 'Module: learning loop' '$CH/CLAUDE.md' && ! grep -q 'Module: learning loop' '$XH/AGENTS.md' && grep -q 'modules=.*routines' '$CH/CLAUDE.md'"
+run --both --modules none
 check "backup created once" "[ \$(ls '$CH'/CLAUDE.md.hap-backup-* | wc -l) -eq 1 ]"
 
 run --both --dry-run --uninstall; check "dry-run uninstall changes nothing" "[ \$(blocks '$CH/CLAUDE.md') -eq 1 ]"
@@ -73,6 +76,9 @@ check "uninstall after --force restores foreign agent" "cmp -s '$XH/agents/criti
 XH2="$T/codex2"
 env -u AGENTS_SKILLS_DIR bash "$INSTALL" --no-plugin-cmd --codex --codex-home "$XH2" >/dev/null 2>&1
 check "fallback skills under --codex-home" "[ -f '$XH2/skills/start-gate/SKILL.md' ]"
+run --claude --dry-run
+check "learning-loop skill shipped in the Claude plugin (installed with it)" "[ -f '$REPO/plugins/human-agent-process/skills/learning-loop/SKILL.md' ] && grep -q 'plugin' '$T/out.log'"
+check "learning-loop skill in Codex fallback dir" "[ -f '$XH2/skills/learning-loop/SKILL.md' ]"
 
 # plugin commands: marketplace add AND plugin add, against the given homes (fake CLIs)
 FB="$T/fakebin"; mkdir -p "$FB"
