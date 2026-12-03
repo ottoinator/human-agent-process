@@ -1,5 +1,5 @@
-<!-- human-agent-process:begin v2.2.0 modules=concurrency,design-reference,growth,impact-map,learning-loop,remote-review,routines,second-opinion -->
-Human-agent process v2.2.0. Managed block: do not edit between the markers; reinstall to change it.
+<!-- human-agent-process:begin v2.3.0 modules=concurrency,design-reference,growth,impact-map,learning-loop,remote-review,routines,second-opinion -->
+Human-agent process v2.3.0. Managed block: do not edit between the markers; reinstall to change it.
 
 ## Owner boundary
 

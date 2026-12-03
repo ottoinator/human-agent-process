@@ -38,6 +38,12 @@ an equivalent chat block with the same fields:
 - evidence plan: the runnable acceptance check with at least one case that
   must pass and one that must fail, and the thinnest end-to-end slice to build
   first
+- one metric that must not fall: source, value before, command
+- for a change with wide reach (more than one component or any shared
+  resource): the critic sets the result metric with its target and the
+  must-not-fall metric before build; report done only after a re-measurement
+  12 to 24 hours after go-live shows the target reached and the must-not-fall
+  metric not below its value before
 - owner questions, each with a recommendation; or "none"
 - the lead's own decisions, so they are visible
 - critic response: every blocker and major answered as fixed, owner question,

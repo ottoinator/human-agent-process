@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.0 - 2026-12-03
+
+- Acceptance names one metric that must not fall, with its value before and a
+  command. For a change with wide reach (more than one component or any shared
+  resource) the critic sets the metrics before build, and done is reported only
+  after a re-measurement 12 to 24 hours after go-live.
+
 ## 2.2.0 - 2026-11-29
 
 - **Goal files and stages.** A goal that outlives a session keeps its state in

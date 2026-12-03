@@ -64,6 +64,7 @@ Time, cost, privacy, safety, data, operations, maintenance.
   - must pass:
   - must fail:
 - Thinnest end-to-end slice first:
+- Metric that must not fall (source, value before, command):
 
 ## Owner questions
 
