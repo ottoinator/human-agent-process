@@ -29,6 +29,13 @@ Building takes a cheaper one. Watching is a script, not a model. A critic
 without money or statistics risk may run cheaper too. See
 [roles and cost](roles-and-cost.md).
 
+## One critic pass per goal
+
+Stages do not each get their own critic. The critic reviews the plan before the
+first build step and the result before the goal is reported done. A stage with
+money or statistics risk gets its own, with the full setting
+([critic and evidence](critic-and-evidence.md)).
+
 ## The lead builds through the implementer
 
 A lead that steers a multi-step goal keeps its own context small. It does not

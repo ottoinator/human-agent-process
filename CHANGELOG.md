@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4.0 - 2026-12-07
+
+- A goal that runs in stages gets the critic once per goal, before the first
+  build step and before done. A stage with money or statistics risk gets its
+  own.
+
 ## 2.3.0 - 2026-12-03
 
 - Acceptance names one metric that must not fall, with its value before and a

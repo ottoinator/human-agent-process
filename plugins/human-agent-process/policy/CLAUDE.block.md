@@ -1,5 +1,5 @@
-<!-- human-agent-process:begin v2.3.0 modules=concurrency,design-reference,growth,impact-map,learning-loop,remote-review,routines,second-opinion -->
-Human-agent process v2.3.0. Managed block: do not edit between the markers; reinstall to change it.
+<!-- human-agent-process:begin v2.4.0 modules=concurrency,design-reference,growth,impact-map,learning-loop,remote-review,routines,second-opinion -->
+Human-agent process v2.4.0. Managed block: do not edit between the markers; reinstall to change it.
 
 ## Owner boundary
 
@@ -72,7 +72,7 @@ Cost contract:
 
 ## Critic before the human, evidence before done
 
-From Tier 2, an independent critic reviews the plan before build and the artefact after build. Self-review does not count. `blocker` stops delivery, `major` is fixed before the owner sees it, `minor` is optional. Answer every blocker and major: fixed, owner question, accepted risk, deferred, or n/a.
+From Tier 2, an independent critic reviews the plan before build and the artefact after build. Self-review does not count. Staged goals: once each; money or statistics stages add one. `blocker` stops delivery, `major` is fixed before the owner sees it, `minor` is optional. Answer every blocker and major: fixed, owner question, accepted risk, deferred, or n/a.
 
 "Done" needs evidence for every success criterion, never model confidence, a subagent's completion message, a happy path, or HTTP 200. Define acceptance as a runnable check with known answers: at least one case that must pass and one that must fail. Report done only after seeing that check green yourself, and report the number of valid results, not the number of runs.
 

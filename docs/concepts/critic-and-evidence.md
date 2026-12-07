@@ -4,6 +4,9 @@
 
 From Tier 2, an independent critic reviews the plan before build and the
 artefact after build, in a fresh context. Self-review does not count.
+A goal that runs in stages gets this once per goal, not once per stage: the
+plan before the first build step, the result before the goal is reported done.
+A stage with money or statistics risk gets its own critic.
 Severity: `blocker` stops delivery, `major` is fixed before the owner sees
 the work, `minor` is optional. Every blocker and major gets an answer: fixed,
 owner question, accepted risk, deferred, or not applicable.
