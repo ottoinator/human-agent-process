@@ -65,6 +65,7 @@ Time, cost, privacy, safety, data, operations, maintenance.
   - must fail:
 - Thinnest end-to-end slice first:
 - Metric that must not fall (source, value before, command):
+- Shared-resource budget (every consumer, use before and after, sum within limit, command each):
 
 ## Owner questions
 

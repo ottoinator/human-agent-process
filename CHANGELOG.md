@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.5.0 - 2026-12-17
+
+- A change with wide reach is at least Tier 2, whatever its size in lines. For
+  each shared resource it touches (a rate limit, a quota, a pool, a disk
+  budget) the record holds a budget with every consumer's use before and
+  after; a co-consumer counts as untouched only when that budget holds. The
+  critic reports a missing budget as major. Based on two weeks of operation:
+  one case of this kind, and no needless upgrade of a small fix.
+
 ## 2.4.0 - 2026-12-07
 
 - A goal that runs in stages gets the critic once per goal, before the first

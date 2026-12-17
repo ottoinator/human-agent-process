@@ -14,7 +14,8 @@ sees one bundled set of questions instead of a trickle.
 
 Classify the request with the tiers of the core rules (0 trivial, 1 small,
 2 feature or user-facing, 3 new project or product or high risk). A new
-project and a new product are the same thing and always Tier 3.
+project and a new product are the same thing and always Tier 3. A change
+with wide reach is at least Tier 2, whatever its size in lines.
 
 Start the answer with exactly one line:
 
@@ -44,6 +45,11 @@ an equivalent chat block with the same fields:
   must-not-fall metric before build; report done only after a re-measurement
   12 to 24 hours after go-live shows the target reached and the must-not-fall
   metric not below its value before
+- for each shared resource the change touches (a rate limit, a quota, a pool,
+  a disk budget): a budget with every consumer's use before and after, all
+  consumers listed, the sum after within the limit, each with a command to
+  measure it; a co-consumer may be marked untouched only when this budget
+  holds
 - owner questions, each with a recommendation; or "none"
 - the lead's own decisions, so they are visible
 - critic response: every blocker and major answered as fixed, owner question,
